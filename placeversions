@@ -1,9 +1,9 @@
 local placevers = {
     [13438553315] = { Name = "Decaying Winter", PlaceVersion = 3196 },
-    [114931763326993] = { Name = "Decaying Winter Legacy", PlaceVersion = 74 },
+    [114931763326993] = { Name = "Decaying Winter Legacy", PlaceVersion = 76 },
 
     Universes = {
-        [6190071862] = { Name = "Grave/Digger", PlaceVersion = 3219 },
+        [6190071862] = { Name = "Grave/Digger", PlaceVersion = 3220 },
         [73885730] = { Name = "Prison Life", PlaceVersion = 423 },
         [3293525400] = { Name = "Dummies vs Noobs" },
         [1390601379] = { Name = "Combat Warriors" },
